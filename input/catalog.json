@@ -1,0 +1,70 @@
+{
+  "name": "印次",
+  "mark": "IMPRINT",
+  "author": "林予 · 编辑设计",
+  "headline": "为不同读者编排一套书。",
+  "tool": "版本室",
+  "theme": "archive",
+  "projects": [
+    {
+      "id": "A01",
+      "name": "夹层",
+      "en": "FOLDS",
+      "role": "版式设计",
+      "medium": "书籍",
+      "year": 2025,
+      "description": "折页把一条街区的日夜并排放在同一张纸上。",
+      "image": "images/A01.svg"
+    },
+    {
+      "id": "A02",
+      "name": "回声",
+      "en": "ECHO",
+      "role": "视觉指导",
+      "medium": "书籍",
+      "year": 2025,
+      "description": "用重复的弧线记录一场声音展的余韵。",
+      "image": "images/A02.svg"
+    },
+    {
+      "id": "A03",
+      "name": "字面",
+      "en": "GLYPH",
+      "role": "版式设计",
+      "medium": "海报",
+      "year": 2024,
+      "description": "对照六套网格中同一组字的重心。",
+      "image": "images/A03.svg"
+    },
+    {
+      "id": "A04",
+      "name": "风向",
+      "en": "DRIFT",
+      "role": "视觉指导",
+      "medium": "海报",
+      "year": 2024,
+      "description": "把风的转向压缩进一本口袋年鉴。",
+      "image": "images/A04.svg"
+    },
+    {
+      "id": "A05",
+      "name": "本地",
+      "en": "LOCAL",
+      "role": "版式设计",
+      "medium": "书籍",
+      "year": 2023,
+      "description": "以纸张深浅标出田野访谈的不同声音。",
+      "image": "images/A05.svg"
+    },
+    {
+      "id": "A06",
+      "name": "漫谈",
+      "en": "NOTES",
+      "role": "视觉指导",
+      "medium": "书籍",
+      "year": 2023,
+      "description": "从衬线的开口出发，编一组阅读练习。",
+      "image": "images/A06.svg"
+    }
+  ]
+}

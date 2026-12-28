@@ -1,0 +1,30 @@
+{
+  "request": {
+    "revision": 2,
+    "role": "版式设计",
+    "medium": "书籍",
+    "search": ""
+  },
+  "success": {
+    "revision": 2,
+    "ids": [
+      "A01",
+      "A05"
+    ]
+  },
+  "stale": {
+    "revision": 1,
+    "ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06"
+    ]
+  },
+  "failure": {
+    "revision": 3,
+    "error": "request"
+  }
+}

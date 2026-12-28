@@ -1,0 +1,1238 @@
+{
+  "390": {
+    "full": {
+      "first": null,
+      "rows": [
+        {
+          "step": 1,
+          "input": [
+            "add",
+            "A01"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 2,
+          "input": [
+            "add",
+            "A02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A02"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A02"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 3,
+          "input": [
+            "add",
+            "A03"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A02",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A02",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 4,
+          "input": [
+            "remove",
+            "A02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 5,
+          "input": [
+            "add",
+            "A01"
+          ],
+          "changed": [],
+          "want": {
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 6,
+          "input": [
+            "add",
+            "X00"
+          ],
+          "changed": [
+            "error"
+          ],
+          "want": {
+            "error": "id",
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "id",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 7,
+          "input": [
+            "save",
+            "甲"
+          ],
+          "changed": [
+            "versions",
+            "error"
+          ],
+          "want": {
+            "versions": [
+              "甲"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 8,
+          "input": [
+            "add",
+            "A04"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A03",
+              "A04"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 9,
+          "input": [
+            "save",
+            "乙"
+          ],
+          "changed": [
+            "versions"
+          ],
+          "want": {
+            "versions": [
+              "甲",
+              "乙"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 10,
+          "input": [
+            "remove",
+            "A01"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A03",
+              "A04"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 11,
+          "input": [
+            "save",
+            "丙"
+          ],
+          "changed": [
+            "versions"
+          ],
+          "want": {
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 12,
+          "input": [
+            "restore",
+            "甲"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 13,
+          "input": [
+            "restore",
+            "未知"
+          ],
+          "changed": [
+            "error"
+          ],
+          "want": {
+            "error": "version",
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "version",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        }
+      ]
+    },
+    "negative": {
+      "step": 2,
+      "field": "queue"
+    },
+    "stale": [
+      false,
+      true
+    ]
+  },
+  "1366": {
+    "full": {
+      "first": null,
+      "rows": [
+        {
+          "step": 1,
+          "input": [
+            "add",
+            "A01"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 2,
+          "input": [
+            "add",
+            "A02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A02"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A02"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 3,
+          "input": [
+            "add",
+            "A03"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A02",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A02",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 4,
+          "input": [
+            "remove",
+            "A02"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 5,
+          "input": [
+            "add",
+            "A01"
+          ],
+          "changed": [],
+          "want": {
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 6,
+          "input": [
+            "add",
+            "X00"
+          ],
+          "changed": [
+            "error"
+          ],
+          "want": {
+            "error": "id",
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [],
+            "failed": [],
+            "added": 0,
+            "error": "id",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 7,
+          "input": [
+            "save",
+            "甲"
+          ],
+          "changed": [
+            "versions",
+            "error"
+          ],
+          "want": {
+            "versions": [
+              "甲"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 8,
+          "input": [
+            "add",
+            "A04"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A03",
+              "A04"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 9,
+          "input": [
+            "save",
+            "乙"
+          ],
+          "changed": [
+            "versions"
+          ],
+          "want": {
+            "versions": [
+              "甲",
+              "乙"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 10,
+          "input": [
+            "remove",
+            "A01"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A03",
+              "A04"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 11,
+          "input": [
+            "save",
+            "丙"
+          ],
+          "changed": [
+            "versions"
+          ],
+          "want": {
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A03",
+              "A04"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 12,
+          "input": [
+            "restore",
+            "甲"
+          ],
+          "changed": [
+            "queue"
+          ],
+          "want": {
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        },
+        {
+          "step": 13,
+          "input": [
+            "restore",
+            "未知"
+          ],
+          "changed": [
+            "error"
+          ],
+          "want": {
+            "error": "version",
+            "queue": [
+              "A01",
+              "A03"
+            ]
+          },
+          "actual": {
+            "active": null,
+            "queue": [
+              "A01",
+              "A03"
+            ],
+            "filter": [
+              "",
+              "",
+              ""
+            ],
+            "shown": [
+              "A01",
+              "A02",
+              "A03",
+              "A04",
+              "A05",
+              "A06"
+            ],
+            "draft": "",
+            "versions": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "failed": [],
+            "added": 0,
+            "error": "version",
+            "depth": 0,
+            "focus": ""
+          },
+          "diff": {}
+        }
+      ]
+    },
+    "negative": {
+      "step": 2,
+      "field": "queue"
+    },
+    "stale": [
+      false,
+      true
+    ]
+  }
+}
